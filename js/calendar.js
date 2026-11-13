@@ -60,6 +60,8 @@ const getMonthName = (monthIndex) => {
         "January", "February", "March", "April", "May", "June",
         "July", "August", "September", "October", "November", "December"
     ];
+
+    return monthNames[monthIndex];
 };
 
 const formatDateKey = (year, month, day) => {
@@ -117,7 +119,7 @@ const getSlotsForDate = (year, month, day) => {
 
 // Render Calendar
 const renderCalendar = () => {
-    if (!claendarGrid || !calendarMonthLabel) return;
+    if (!calendarGrid || !calendarMonthLabel) return;
 
     // if the calendar is not (!) available, don't run!
     // if the monthlabel is not (!) available, don't run!
@@ -174,7 +176,7 @@ const renderCalendar = () => {
             };
 
             selectedTime = "";
-            selecctedTimeInput.value = "";
+            selectedTimeInput.value = "";
 
             selectedDateText.textContent = formatReadableDate(currentYear, currentMonth, day);
             renderCalendar();
