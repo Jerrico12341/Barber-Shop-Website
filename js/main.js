@@ -59,7 +59,7 @@ const services = [
   {
     id: 1,
     title: "Classic Haircut",
-    image: "assests/images/feature-1.jpg",
+    image: "assets/images/feature-1.jpg",
     alt: "Classic haircut",
     description: "Timeless cuts with modern precision-tailored to your style.",
     price: 25,
@@ -82,7 +82,7 @@ const services = [
     popular: false,
     details: [
       "Beard assessment and shaping based on face structure.",
-      ,
+      
       "Line-up around cheeks, jawline, and neckline.",
       "Trimmers and detail tools used for crisp edges.",
       "Conditioning beard product may be applied for softness.",
@@ -92,7 +92,7 @@ const services = [
   {
     id: 3,
     title: "Straight Razor Shave",
-    image: "assests/images/feature-3.jpg",
+    image: "assets/images/feature-3.jpg",
     alt: "Straight Razor Shave",
     description: "Hot towel, smooth shave, and classic barbershop experience.",
     price: 30,
@@ -278,7 +278,7 @@ const renderServices = () => {
                     <button
                         class="service-details-btn"
                         type="button"
-                        data-service-id="${servcie.id}"
+                        data-service-id="${service.id}"
                     >
                         View Details
                     </button>
