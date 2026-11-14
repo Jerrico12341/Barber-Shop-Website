@@ -182,6 +182,7 @@ const renderCalendar = () => {
             renderCalendar();
             renderTimeSlots();
             bookingMessage.textContent = "";
+            bookingMessage.className = "booking-message";
         });
 
         calendarGrid.appendChild(dayButton);
