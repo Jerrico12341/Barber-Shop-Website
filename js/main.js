@@ -4,37 +4,37 @@
 // =========
 
 // DOM Elements
-const yearEl = document.getElementById("year");
+const yearEl = document.getElementById("year"); //index.html line 214
 
-const nav = document.getElementById("nav");
-const menuBtn = document.getElementById("menuBtn");
-const mobileMenu =  document.getElementById("mobileMenu");
+const nav = document.getElementById("nav"); // index.html line 20
+const menuBtn = document.getElementById("menuBtn"); //index.html line 27
+const mobileMenu =  document.getElementById("mobileMenu"); //index.html line 31
 
-const featureGrid = document.getElementById("featureGrid");
-const hoursList = document.getElementById("hoursList");
+const featureGrid = document.getElementById("featureGrid"); //index.html line 68
+const hoursList = document.getElementById("hoursList"); //index.html line 192
 
-const ctaBtn = document.getElementById("ctaBtn");
-const callBtn = document.getElementById("callBtn");
+const ctaBtn = document.getElementById("ctaBtn"); //index.html line 116
+const callBtn = document.getElementById("callBtn"); //index.html line 117
 
-const phoneLink = document.getElementById("phoneLink");
-const addressLink = document.getElementById("addressLink");
-const emailLink = document.getElementById("emailLink");
+const phoneLink = document.getElementById("phoneLink"); //index.html line 205
+const addressLink = document.getElementById("addressLink"); //index.html line 202
+const emailLink = document.getElementById("emailLink"); //index.html line 208
 
-const heading = document.getElementById("heroHeading");
-const heroSubtext = document.getElementById("heroSubtext");
+const heading = document.getElementById("heroHeading"); //index.html line 42
+const heroSubtext = document.getElementById("heroSubtext"); //index.html line 43
 
 // Modal Elements
-const serviceModal = document.getElementById("serviceModal");
+const serviceModal = document.getElementById("serviceModal"); //index.html line 219
 
 // const?(), serviceModal?(), =(), document (), .(), getElementById(), (), ""(),
-const serviceModalOverlay = document.getElementById("serviceModalOverlay");
+const serviceModalOverlay = document.getElementById("serviceModalOverlay"); //index.html line 220
 
-const serviceModalClose = document.getElementById("serviceModalClose");
+const serviceModalClose = document.getElementById("serviceModalClose");//index.html line 230
 
-const serviceModalTitle = document.getElementById("serviceModalTitle");
+const serviceModalTitle = document.getElementById("serviceModalTitle");//index.html line 233
 
-const serviceModalPrice = document.getElementById("serviceModalPrice");
-const serviceModalList = document.getElementById("serviceModalList");
+const serviceModalPrice = document.getElementById("serviceModalPrice");//index.html line 234
+const serviceModalList = document.getElementById("serviceModalList");//index.html line 235
 
 
 // Main Shop Object

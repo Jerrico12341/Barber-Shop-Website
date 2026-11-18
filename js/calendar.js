@@ -4,19 +4,19 @@
 // ========
 
 // DOM Elements
-const calendarGrid = document.getElementById("calendarGrid");
-const calendarMonthLabel = document.getElementById("calendarMonthLabel");
-const prevMonthBtn = document.getElementById("prevMonthBtn");
-const nextMonthBtn = document.getElementById("nextMonthBtn");
+const calendarGrid = document.getElementById("calendarGrid"); //index line 139
+const calendarMonthLabel = document.getElementById("calendarMonthLabel"); //index line 125
+const prevMonthBtn = document.getElementById("prevMonthBtn"); //index line 124
+const nextMonthBtn = document.getElementById("nextMonthBtn"); //index line 126
 
-const selectedDateText = document.getElementById("selectedDateText");
-const timeSlots = document.getElementById("timeSlots");
+const selectedDateText = document.getElementById("selectedDateText"); //index line 147
+const timeSlots = document.getElementById("timeSlots"); //index line 150
 
-const bookingForm = document.getElementById("bookingForm");
-const customerName = document.getElementById("customerName");
-const customerService = document.getElementById("customerService");
-const selectedTimeInput = document.getElementById("selectedTimeInput");
-const bookingMessage = document.getElementById("bookingMessage");
+const bookingForm = document.getElementById("bookingForm"); //index line 151
+const customerName = document.getElementById("customerName"); //index line 153
+const customerService = document.getElementById("customerService"); //index line 162
+const selectedTimeInput = document.getElementById("selectedTimeInput"); //index line 173
+const bookingMessage = document.getElementById("bookingMessage"); //index line 177
 
 // Calendar State
 const today = new Date ();
@@ -29,7 +29,7 @@ let selectedTime = "";
 
 // Time Slot Data
 const weekdaySlots = [
-    "9:00 AM",
+    "8:00 AM",
     "10:00 AM",
     "11:00 AM",
     "1:00 PM",
